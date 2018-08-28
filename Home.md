@@ -27,4 +27,10 @@ Basic steps:
 * Get a list of available networks via `sudo iwlist wlan0 scan`
 * Add network credentials via `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
 
+#### Printer testing and printing w/CUPS
+
+* Make sure CUPS is installed and running
+* `lptstat -p` for a list a printers 
+* `lpr hello.text` for printing the contents of hello.text
+
 
