@@ -24,7 +24,7 @@ Follow [Setting WiFi up via the command line](https://www.raspberrypi.org/docume
 
 Basic steps:
 
-* get a list of available networks via `sudo iwlist wlan0 scan`
-* adding network credentials via `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
+* Get a list of available networks via `sudo iwlist wlan0 scan`
+* Add network credentials via `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
 
 
