@@ -4,7 +4,7 @@ See the website at https://ut.github.io/INTPRN for more general informations abo
 
 Here are some more detailed informations on some aspects of the setup.
 
-### Hardware: Printers
+### Printer
 
 #### [[ZJ 58mm]] Thermal/POS-Printer USB
 
@@ -16,7 +16,21 @@ Here are some more detailed informations on some aspects of the setup.
 
 [[Thermal paper]] without BPA
 
-### Hardware: Raspi
+### Raspberry Pi
+
+#### OS Installation
+
+* Get an raspbian image OR buy a pre-installed NOOBS SD card
+
+Get an raspbian image
+
+* Download current [Raspbian image](https://www.raspberrypi.org/downloads/raspbian/) to your PC
+* Download and install [Etcher](https://etcher.io/) to flash image 
+* Start Etcher and flash image onto a SD Card (min. 8 GB, better 16 GB)
+
+#### Raspi Setup
+
+see https://ut.github.io/INTPRN/controller.html
 
 #### WLAN/WIFI Setup
 
