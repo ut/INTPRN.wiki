@@ -41,6 +41,8 @@ Basic steps:
 * Get a list of available networks via `sudo iwlist wlan0 scan`
 * Add network credentials via `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
 
+More tips at https://www.elektronik-kompendium.de/sites/raspberry-pi/1912221.htm
+
 #### Printer testing and printing w/CUPS
 
 * Make sure CUPS is installed and running
